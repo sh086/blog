@@ -1,13 +1,6 @@
 export default [
+  {text: '博客', link: '/docs/blog/'},
   {text: '指南', link: '/docs/guide/'},
-  {text: '工作流', link: '/docs/workflow/'},
-  {text: '量化', link: '/docs/quant/'},
-  // {text: '创业', link: '/docs/project/'},
-  {
-    text: '更多',
-    items: [
-      { text: '我的动态', link: '/docs/more/history/' },
-      { text: '在线工具箱', link: '/docs/more/tools/' },
-    ]
-  },
+  {text: '项目', link: '/docs/project/'},
+  {text: '工具', link: '/docs/tools/'},
 ] 

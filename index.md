@@ -7,11 +7,11 @@ hero:
   tagline: 每周都要总结学会的知识点哦
   actions:
     - theme: brand
+      text: 博客
+      link: ./docs/blog/
+    - theme: alt
       text: 指南
       link: ./docs/guide/
-    - theme: alt
-      text: 收藏视频
-      link: ./docs/more/video
   image:
       src: /logo.svg
       alt: VitePress

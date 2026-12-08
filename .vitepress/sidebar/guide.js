@@ -3,7 +3,7 @@
 /**
  * VitePress左侧栏
  */
-const vitepressBaseUrl =  '/docs/guide/webapp/vitepress/';
+const vitepressBaseUrl =  '/docs/guide/vitepress/';
 const vitepress =  [
   {
     text: 'VitePress',

@@ -84,9 +84,9 @@ export default {
   data() {
     return {
       recommendedArticles: [
-        { id: 1, title: '使用VitePress搭建在线博客', url: '/blog/docs/guide/webapp/vitepress/' },
-        { id: 2, title: '海绵宝宝经济科普短视频', url: '/blog/docs/workflow/2026/20260530_海绵宝宝经济科普短视频教学' },
-        { id: 3, title: 'JUL原生日志框架', url: '/blog/docs/develop/2025/20250401_JUL原生日志框架' }
+        { id: 1, title: '使用VitePress搭建在线博客', url: '/blog/docs/guide/vitepress/' },
+        { id: 2, title: '海绵宝宝经济科普短视频', url: '/blog/docs/blog/2026/20260608_海绵宝宝经济科普短视频教学' },
+        { id: 3, title: 'JUL原生日志框架', url: '/blog/docs/blog/2025/20250401_JUL原生日志框架' }
       ]
     };
   }
