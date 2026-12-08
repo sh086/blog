@@ -1,3 +1,17 @@
+<!-- 
+ 
+ 组件用法示例：
+<VideoList :videos="[
+  { 
+    url: 'https://www.bilibili.com/bangumi/play/ss123989', 
+    poster: 'https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2927572599.webp', 
+    type: '电影',
+    title: '得闲谨制'
+  },
+]" />
+
+-->
+
 <template>
   <div class="video-list">
     <div
